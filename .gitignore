@@ -1,0 +1,6 @@
+# Unity cache y carpetas temporales
+/Library/
+/Temp/
+/obj/
+/Build/
+/Library/PackageCache/

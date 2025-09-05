@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 3e328c4e1d4b43e4cb2e54077b651fbd
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 237654
+  packageName: AA Soccer Goalkeeper Animations package
+  packageVersion: 1.0
+  assetPath: Assets/animo/AA_Soccer_Goalkeeper/Controller/AA_Soccer_Goal_Ball_Kick.Controller
+  uploadId: 539312

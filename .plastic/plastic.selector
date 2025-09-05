@@ -1,0 +1,3 @@
+repository "Protocolo-Penalty/Protocolo-Penalty@4674112734764@cloud"
+  path "/"
+    smartbranch "/main/Miguel"

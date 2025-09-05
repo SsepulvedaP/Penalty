@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a31278ca532917342a534a26e93cc6a4
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 237654
+  packageName: AA Soccer Goalkeeper Animations package
+  packageVersion: 1.0
+  assetPath: Assets/animo/AA_Soccer_Goalkeeper/Controller/AA_Soccer_Goal_Waiting01.Controller
+  uploadId: 539312

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: b01d8a7947c486149a25bf7a06418211
+timeCreated: 1548397350
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 137041
+  packageName: 3d Soccer Football
+  packageVersion: 1.0
+  assetPath: Assets/Football Shooter/Materials/football1/fooball_FootballSG1.mat
+  uploadId: 289904

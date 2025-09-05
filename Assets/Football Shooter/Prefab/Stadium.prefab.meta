@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: e3f0796019002d841adb2d4340dc6a85
+timeCreated: 1544607428
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 137041
+  packageName: 3d Soccer Football
+  packageVersion: 1.0
+  assetPath: Assets/Football Shooter/Prefab/Stadium.prefab
+  uploadId: 289904

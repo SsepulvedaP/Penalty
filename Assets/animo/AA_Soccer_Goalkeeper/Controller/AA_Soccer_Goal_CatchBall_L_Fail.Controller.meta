@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6eb2a0077dc8cdb4696e13c0f22e07ab
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 237654
+  packageName: AA Soccer Goalkeeper Animations package
+  packageVersion: 1.0
+  assetPath: Assets/animo/AA_Soccer_Goalkeeper/Controller/AA_Soccer_Goal_CatchBall_L_Fail.Controller
+  uploadId: 539312

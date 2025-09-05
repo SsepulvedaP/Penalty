@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 6c1ae4d93bdcd4f43b68b84eac9655c1
+timeCreated: 1544611035
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 137041
+  packageName: 3d Soccer Football
+  packageVersion: 1.0
+  assetPath: Assets/Football Shooter/Materials/Gate/White.mat
+  uploadId: 289904

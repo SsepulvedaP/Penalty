@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 839617d345ad0ba49808a57ee15ad026
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 237654
+  packageName: AA Soccer Goalkeeper Animations package
+  packageVersion: 1.0
+  assetPath: Assets/animo/AA_Soccer_Goalkeeper/Controller/AA_Soccer_Goal_Down_FD.Controller
+  uploadId: 539312

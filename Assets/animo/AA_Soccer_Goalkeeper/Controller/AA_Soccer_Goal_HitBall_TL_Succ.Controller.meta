@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 52d7877033add9e4181f7a0848c3abf7
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 237654
+  packageName: AA Soccer Goalkeeper Animations package
+  packageVersion: 1.0
+  assetPath: Assets/animo/AA_Soccer_Goalkeeper/Controller/AA_Soccer_Goal_HitBall_TL_Succ.Controller
+  uploadId: 539312

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d235beef900124c4aa1508abd66c3c0f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 237654
+  packageName: AA Soccer Goalkeeper Animations package
+  packageVersion: 1.0
+  assetPath: Assets/animo/AA_Soccer_Goalkeeper/Controller/AA_Soccer_Goal_HoldBall_GetUp_LD.Controller
+  uploadId: 539312

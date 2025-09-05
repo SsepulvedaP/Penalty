@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 9536172177255441dac46c3b74895045
+timeCreated: 1469689691
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 137041
+  packageName: 3d Soccer Football
+  packageVersion: 1.0
+  assetPath: Assets/Football Shooter/Materials/Other/New Physics2D Material.physicsMaterial2D
+  uploadId: 289904

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 7e14de7b5ca30b046a651a71c117e14b
+timeCreated: 1537117767
+licenseType: Store
+TextScriptImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 137041
+  packageName: 3d Soccer Football
+  packageVersion: 1.0
+  assetPath: Assets/Football Shooter/Documentation/Readme.txt
+  uploadId: 289904

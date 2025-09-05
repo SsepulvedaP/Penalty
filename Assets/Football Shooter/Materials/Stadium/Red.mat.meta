@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: c2767ccad72723748bd5c6b85d888893
+timeCreated: 1544602967
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 137041
+  packageName: 3d Soccer Football
+  packageVersion: 1.0
+  assetPath: Assets/Football Shooter/Materials/Stadium/Red.mat
+  uploadId: 289904

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 0c68eb7d188948849acfe135bdc2e8d5
+timeCreated: 1544602966
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 137041
+  packageName: 3d Soccer Football
+  packageVersion: 1.0
+  assetPath: Assets/Football Shooter/Materials/Stadium/Grass1.mat
+  uploadId: 289904

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 30650d3cbee062d4892e936c0fe258d0
+timeCreated: 1548398726
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 137041
+  packageName: 3d Soccer Football
+  packageVersion: 1.0
+  assetPath: Assets/Football Shooter/Prefab/Gate.prefab
+  uploadId: 289904

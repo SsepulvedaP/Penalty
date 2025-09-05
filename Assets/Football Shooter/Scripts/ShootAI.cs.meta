@@ -1,0 +1,20 @@
+fileFormatVersion: 2
+guid: f50b3df8eb832ea49b08f2764d528902
+timeCreated: 1529650352
+licenseType: Store
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 137041
+  packageName: 3d Soccer Football
+  packageVersion: 1.0
+  assetPath: Assets/Football Shooter/Scripts/ShootAI.cs
+  uploadId: 289904

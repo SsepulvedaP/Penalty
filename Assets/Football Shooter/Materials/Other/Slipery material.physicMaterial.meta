@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5cba9612bbcff9c4f96682c0c9fd0784
+timeCreated: 1537095471
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 137041
+  packageName: 3d Soccer Football
+  packageVersion: 1.0
+  assetPath: Assets/Football Shooter/Materials/Other/Slipery material.physicMaterial
+  uploadId: 289904

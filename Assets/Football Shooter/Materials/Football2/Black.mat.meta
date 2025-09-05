@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 19ad7fd2190bb5f42b3547d06b1f709d
+timeCreated: 1531200975
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 137041
+  packageName: 3d Soccer Football
+  packageVersion: 1.0
+  assetPath: Assets/Football Shooter/Materials/Football2/Black.mat
+  uploadId: 289904
